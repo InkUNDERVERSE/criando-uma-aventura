@@ -1,0 +1,39 @@
+.asset-regular {
+  font-family: "Asset", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    background-color: rgb(23, 83, 11);
+    color: white;
+    font-family: "Asset", serif;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    height: 700px;
+}
+
+button{
+   background-color: rgb(155, 231, 33); 
+   color: rgb(238, 242, 243);
+   font-family: "Asset", serif;
+}
+
+.passo{
+    display: none;
+}
+
+.ativo{
+    display: block;
+}
+
+main {
+    max-width: 90%;
+    max-width: 90%;
+}
+
+img {
+    max-width: 90%;
+}
